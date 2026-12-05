@@ -1,0 +1,81 @@
+.intro {
+  margin: 104px 0 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.intro__title {
+  max-width: 830px;
+  margin: 0;
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 58px;
+  text-align: left;
+}
+
+.intro__quote {
+  max-width: 722px;
+  margin: 40px 0 0;
+  padding: 0;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 34px;
+}
+
+.intro__quote-text {
+  margin: 0;
+  text-align: left;
+}
+
+.intro__author {
+  display: block;
+  margin: 0;
+  font-style: normal;
+  text-align: right;
+}
+
+.intro__text {
+  max-width: 722px;
+  margin: 40px 0 0;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+@media screen and (max-width: 1024px) {
+  .intro {
+    margin-top: 80px;
+    padding: 0 24px;
+  }
+
+  .intro__title {
+    font-size: 45px;
+    line-height: 49px;
+  }
+
+  .intro__quote,
+  .intro__text {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 544px) {
+  .intro {
+    margin-top: 60px;
+    padding: 0 16px;
+  }
+
+  .intro__title {
+    font-size: 32px;
+    line-height: 35px;
+  }
+
+  .intro__quote {
+    margin-top: 32px;
+    line-height: 30px;
+  }
+
+  .intro__text {
+    margin-top: 32px;
+  }
+}
