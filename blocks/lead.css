@@ -6,8 +6,10 @@
 }
 
 .lead__title {
+  max-width: 680px;
   margin: 0;
   padding: 0 24px;
+  box-sizing: border-box;
   font-size: 96px;
   font-weight: 900;
   line-height: 100px;
@@ -34,6 +36,7 @@
 
 @media screen and (max-width: 1024px) {
   .lead__title {
+    max-width: 520px;
     font-size: 75px;
     line-height: 79px;
   }
@@ -46,6 +49,7 @@
 
 @media screen and (max-width: 544px) {
   .lead__title {
+    max-width: 280px;
     padding: 0 16px;
     font-size: 40px;
     line-height: 44px;
